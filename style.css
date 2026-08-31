@@ -1,4 +1,3 @@
-/* RESET E CONFIGURAÇÕES GERAIS */
 * {
   margin: 0;
   padding: 0;
@@ -30,7 +29,6 @@ body {
   padding: 0 20px;
 }
 
-/* HEADER FIXO COM FLEXBOX */
 .cabecalho {
   display: flex;
   justify-content: space-between;
@@ -68,7 +66,6 @@ body {
   color: var(--azul-escuro);
 }
 
-/* BOTÕES GERAIS */
 .btn {
   display: inline-block;
   padding: 12px 25px;
@@ -100,7 +97,6 @@ body {
   background-color: #219150;
 }
 
-/* FAIXA 1: HERO SECTION */
 .hero {
   background: linear-gradient(rgba(10, 61, 98, 0.85), rgba(10, 61, 98, 0.85)), url('https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1200&q=80') center/cover;
   color: var(--branco);
@@ -153,7 +149,6 @@ body {
   display: block;
 }
 
-/* TITULOS DE SEÇÕES */
 .titulo-secao {
   text-align: center;
   color: var(--azul-escuro);
@@ -161,7 +156,6 @@ body {
   margin-bottom: 40px;
 }
 
-/* FAIXAS GERAIS E GRIDS FLEXBOX */
 .beneficios, .servicos, .resultados, .contato {
   padding: 60px 0;
 }
@@ -210,7 +204,6 @@ body {
   margin-bottom: 10px;
 }
 
-/* FAIXA 4: RESULTADOS */
 .grid-resultados {
   display: flex;
   gap: 20px;
@@ -294,7 +287,6 @@ body {
   border-radius: 4px;
 }
 
-/* RODAPÉ */
 .rodape {
   background-color: var(--azul-escuro);
   color: var(--branco);
@@ -303,7 +295,6 @@ body {
   font-size: 0.9rem;
 }
 
-/* RESPONSIVIDADE COM MEDIA QUERIES (CELULAR) */
 @media (max-width: 768px) {
   .cabecalho {
     flex-direction: column;
